@@ -1,0 +1,11 @@
+name = "off-studio"
+type = "javascript"
+
+[env.production]
+routes = [
+  { pattern = "example.com/*", zone_name = "example.com" }
+]
+
+[build]
+command = ""
+cwd = ""
